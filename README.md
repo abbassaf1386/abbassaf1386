@@ -1,18 +1,81 @@
-<h1 align="center">Hi 👋, I'm amirabbas</h1>
-<h3 align="center">I'm a Python Backend Developer passionate about building modern, scalable, and maintainable web applications. I enjoy designing backend architectures, developing business logic, working with databases, and solving real-world problems through clean and efficient code.My Goal To become a professional Backend Engineer capable of designing and developing reliable, scalable, and production-ready software systems.</h3>
 
-- 🌱 I’m currently learning **fast api**
+# 👋 Hi, I'm Amirabbas Fahimi
 
-- 💬 Ask me about **Django**
+### 🐍 Python Backend Developer | Django Developer
 
-- 📫 How to reach me **abbassaf1386@gmail.com**
+Building reliable, scalable, and maintainable web applications with Python and Django.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abbassaf1386" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abbassaf1386" height="30" width="40" /></a>
+I'm a backend developer passionate about software engineering, database design, and building practical solutions to real-world problems. I enjoy transforming complex requirements into clean, efficient, and well-structured applications.
+
+My focus is on writing maintainable code, designing robust backend systems, and continuously improving my engineering skills.
+
+---
+
+### 🚀 About Me
+
+- 🔭 Building real-world web applications with **Python & Django**
+- 🌱 Currently learning **FastAPI** and modern backend development
+- 💬 Ask me about **Python, Django, Database Design, and Backend Development**
+- 🧠 Interested in software architecture, clean code, and performance optimization
+- 🎯 Working toward becoming a professional **Backend Engineer**
+- 📫 Reach me at: [abbassaf1386@gmail.com](mailto:abbassaf1386@gmail.com)
+
+---
+
+### 🛠️ Languages & Technologies
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,php" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+**Backend Development**
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=abbassaf1386&show_icons=true&locale=en&layout=compact" alt="abbassaf1386" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+</p>
+
+**Tools & Other Technologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,html,css" />
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abbassaf1386&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abbassaf1386&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=abbassaf1386&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/abbassaf1386">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+  </a>
+  <a href="https://github.com/abbassaf1386">
+    <img src="https://skillicons.dev/icons?i=github" width="40" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Good software is not just about writing code; it's about solving problems with thoughtful engineering."</i>
+</p>
