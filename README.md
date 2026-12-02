@@ -48,20 +48,6 @@ My focus is on writing maintainable code, designing robust backend systems, and 
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,html,css" />
 </p>
 
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abbassaf1386&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abbassaf1386&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=abbassaf1386&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ### 🤝 Connect With Me
 
